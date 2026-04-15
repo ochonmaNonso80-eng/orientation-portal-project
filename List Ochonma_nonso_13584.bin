@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HTML Lists Lab</title>
+</head>
+
+<body>
+
+<header>
+    <h1>HTML Lists Lab Tasks</h1>
+</header>
+
+<main>
+
+    <section>
+        <h2>Navigation Menu</h2>
+        <ul>
+            <li>Home</li>
+            <li>About</li>
+            <li>Contact</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Task 1: Unordered List</h2>
+        <ul>
+            <li>Notebook</li>
+            <li>Pen</li>
+            <li>Textbook</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Task 2: Ordered List</h2>
+        <ol>
+            <li>Visit the school portal</li>
+            <li>Fill in your details</li>
+            <li>Submit</li>
+        </ol>
+    </section>
+
+    <section>
+        <h2>Task 3: Description List</h2>
+        <dl>
+            <dt>Lecture</dt>
+            <dd>A teaching session</dd>
+
+            <dt>Assignment</dt>
+            <dd>A task given to students</dd>
+        </dl>
+    </section>
+
+    <section>
+        <h2>Task 4: List Styles</h2>
+
+        <p>Circle</p>
+        <ul style="list-style-type: circle;">
+            <li>Ghana</li>
+            <li>England</li>
+        </ul>
+
+        <p>Square</p>
+        <ul style="list-style-type: square;">
+            <li>Houstin</li>
+            <li>Calabasas</li>
+        </ul>
+
+        <p>None</p>
+        <ul style="list-style-type: none;">
+            <li>Laptop</li>
+            <li>Television</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Task 5: Nested List</h2>
+        <ul>
+            <li>Fruits
+                <ul>
+                    <li>Apple</li>
+                    <li>Orange</li>
+                </ul>
+            </li>
+            <li>Vegetables</li>
+            
+        </ul>
+    </section>
+
+    <section>
+        <h2>Task 7: Ordered List Types</h2>
+
+        <ol type="1">
+            <li>Abraham</li>
+            <li>Lincoln</li>
+        </ol>
+
+        <ol type="A">
+            <li>Precious</li>
+            <li>Damian</li>
+        </ol>
+
+        <ol type="a">
+            <li>Bryan</li>
+            <li>John</li>
+        </ol>
+
+        <ol type="I">
+            <li>Clouse</li>
+            <li>Nonso</li>
+        </ol>
+    </section>
+
+    <section>
+        <h2>Task 8: Control List Counting</h2>
+        <ol start="10">
+            <li>Donald</li>
+            <li>Ephraim</li>
+        </ol>
+    </section>
+
+    <section>
+        <h2>Task 9: Nested Ordered List</h2>
+        <ol>
+            <li>Main Item
+                <ol>
+                    <li>Sub Item</li>
+                </ol>
+            </li>
+        </ol>
+    </section>
+
+    <section>
+        <h2>Task 10: Combined Lists</h2>
+
+        <ul>
+            <li>Nigeria</li>
+        </ul>
+
+        <ol>
+            <li>Abuja</li>
+        </ol>
+
+        <dl>
+            <dt>HTML</dt>
+            <dd>HyperText Markup Language</dd>
+        </dl>
+    </section>
+
+    <section>
+        <h2>Task 11: Emphasis</h2>
+        <ul>
+            <li><strong>Important:</strong> Submit your assignment</li>
+            <li><em>Note:</em> Attend lectures</li>
+        </ul>
+    </section>
+
+</main>
+
+<footer>
+    <p>End of Lab</p>
+</footer>
+
+</body>
+</html>

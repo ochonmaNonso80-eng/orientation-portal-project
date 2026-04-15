@@ -1,0 +1,177 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Portal</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background: #2c3e50;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav {
+            background: #34495e;
+            padding: 10px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        main {
+            display: flex;
+            padding: 20px;
+            gap: 20px;
+        }
+
+        section {
+            flex: 3;
+            background: white;
+            padding: 15px;
+            border-radius: 5px;
+        }
+
+        aside {
+            flex: 1;
+            background: #ecf0f1;
+            padding: 15px;
+            border-radius: 5px;
+        }
+
+        article {
+            background: #fafafa;
+            padding: 10px;
+            margin-bottom: 10px;
+            border-left: 4px solid #3498db;
+        }
+
+        figure {
+            text-align: center;
+        }
+
+        footer {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+
+        details {
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+
+<body>
+<header>
+    <h1>Veritas University Student Portal</h1>
+    <p>Welcome to your academic dashboard</p>
+    <p>Date: <time datetime="2026-03-25">March 25, 2026</time></p>
+</header>
+
+<!-- NAVIGATION -->
+<nav>
+    <ul>
+        <li><a href="#intro">Introduction</a></li>
+        <li><a href="#news">News</a></li>
+        <li><a href="#courses">Courses</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+
+<main>
+
+  
+    <section id="intro">
+        <h2>Introduction</h2>
+        <p>This portal allows students to access course materials, latest updates, and important academic information.</p>
+
+        <!-- ASIDE -->
+        <aside>
+            <h3>Important Notice</h3>
+            <p>Please <mark>complete your registration</mark> before the deadline.</p>
+        </aside>
+    </section>
+
+    <!-- NEWS SECTION -->
+    <section id="news">
+        <h2>Latest News</h2>
+
+        <article>
+            <h3>School Resumption</h3>
+            <p>All students are expected to resume on April 1st, 2026.</p>
+            <footer>
+                <p>Published on <time datetime="2026-03-20">March 20, 2026</time></p>
+            </footer>
+        </article>
+
+        <article>
+            <h3>Examination Update</h3>
+            <p>The examination timetable has been released on the portal.</p>
+            <footer>
+                <p>Published on <time datetime="2026-03-22">March 22, 2026</time></p>
+            </footer>
+        </article>
+
+    </section>
+
+    
+    <section id="courses">
+        <h2>Courses</h2>
+
+        <figure>
+            <img src="https://via.placeholder.com/300" alt="Students learning web programming">
+            <figcaption>Web Programming: HTML, CSS, JavaScript</figcaption>
+        </figure>
+
+        <p>Available courses include Web Programming, Data Structures, and Software Engineering.</p>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+        <h2>Frequently Asked Questions</h2>
+
+        <details>
+            <summary>How do I register for courses?</summary>
+            <p>Login to your portal and navigate to the course registration section.</p>
+        </details>
+
+        <details>
+            <summary>How can I check my results?</summary>
+            <p>Results are available under the results tab after exams are graded.</p>
+        </details>
+    </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer id="contact">
+    <p>Contact: support@veritas.edu.ng</p>
+    <p>&copy; 2026 Veritas University</p>
+    <p><a href="#top" style="color:white;">Back to Top</a></p>
+</footer>
+
+</body>
+</html>
